@@ -1,0 +1,6 @@
+# local-only config / generated data
+config.json
+env
+__pycache__/
+*.pyc
+site/balances.json
